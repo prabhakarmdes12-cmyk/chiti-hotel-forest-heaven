@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  /* Forest Haven Custom Colors */
+  :root {
+    --forest-green: #1a3c2a;
+    --earth-brown: #5c3d2e;
+    --warm-cream: #f5ede3;
+    --canopy-gold: #d4a545;
+    --deep-bark: #2b1d14;
+    --misty-white: #fcf9f5;
+    --forest-shadow: #0d1f16;
+    --leaf-green: #3a7d44;
+  }
+
+  body {
+    @apply bg-[#f5ede3] text-[#2b1d14];
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-[#1a3c2a];
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f5ede3;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1a3c2a;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #0d1f16;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#3a7d44] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#1a3c2a] transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-[#d4a545] text-[#2b1d14] px-6 py-3 rounded-lg font-semibold hover:bg-[#c49535] transition-colors;
+  }
+
+  .btn-outline {
+    @apply border-2 border-[#1a3c2a] text-[#1a3c2a] px-6 py-3 rounded-lg font-semibold hover:bg-[#1a3c2a] hover:text-white transition-colors;
+  }
+
+  .card-glass {
+    @apply backdrop-blur-md bg-white/80 border border-white/20 rounded-xl p-6 shadow-lg;
+  }
+
+  .section-title {
+    @apply text-4xl md:text-5xl font-bold text-[#1a3c2a] mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-[#5c3d2e] mb-12;
+  }
+
+  .room-card {
+    @apply bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300;
+  }
+}
